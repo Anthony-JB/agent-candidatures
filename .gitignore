@@ -1,0 +1,38 @@
+# Environnement Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Secrets et accès API (CRITIQUE)
+.env
+.env.*
+!.env.example
+credentials/
+*.json
+!package.json
+
+# Données d'exécution et fichiers générés
+data/*
+!data/.gitkeep
+output/*
+!output/.gitkeep
+*.pdf
+*.aux
+*.log
+*.out
+
+# Fichiers personnels (données nominatives, CV et prompts privés)
+CV_maitre.md
+modele_mail.md
+AGENTS.md
+templates/cv_template.html
+
+# Système & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
