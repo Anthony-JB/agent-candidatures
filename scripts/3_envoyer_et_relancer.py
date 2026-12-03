@@ -136,10 +136,14 @@ def main():
                     orig_subj = decode_str(orig_msg.get("Subject", ""))
                     orig_id = orig_msg.get("Message-ID", "")
 
+                    date_envoi = row.get("Date d'envoi", "")
+                    intitule_poste = row.get("Intitulé du poste", "")
+                    entreprise = row.get("Entreprise", "")
+
                     followup_body = (
                         f"Bonjour,\n\n"
-                        f"Je me permets de revenir vers vous au sujet de ma candidature envoyée le {row.get('Date d\'envoi')} "
-                        f"pour le poste de {row.get('Intitulé du poste')} au sein de {row.get('Entreprise')}. "
+                        f"Je me permets de revenir vers vous au sujet de ma candidature envoyée le {date_envoi} "
+                        f"pour le poste de {intitule_poste} au sein de {entreprise}. "
                         f"Je reste très intéressé par vos projets et me tiens à votre disposition pour en discuter.\n\n"
                         f"Bien cordialement,\n{SENDER_NAME}"
                     )
